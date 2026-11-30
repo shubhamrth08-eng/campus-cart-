@@ -1,0 +1,6 @@
+{
+  "name": "CampusCart",
+  "description": "Hyper-local campus delivery prototype for DGU hostel students offering snacks, hot food, stationery, and daily essentials with student-friendly flat convenience fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
